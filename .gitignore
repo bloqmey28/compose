@@ -1,0 +1,13 @@
+# Docker
+.docker/
+db_data/
+mysql_data/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
